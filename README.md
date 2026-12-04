@@ -15,7 +15,7 @@ Para gerar uma versão de produção: `npm run build`; para pré-visualizar: `np
 
 ## Mapa
 
-O mapa mostra Alto Boa Vista, Cariacica–ES como área aproximada, pois não foi fornecido endereço ou coordenada exata. O botão abre a busca do local no Google Maps.
+O site informa um único endereço: R. Carlos Chagas - Morada da Barra, Vila Velha - ES, 29126-570. O botão do mapa abre a busca desse endereço no Google Maps.
 
 Para ativar o mapa incorporado da Google Maps Platform, habilite a Maps Embed API no projeto Google Cloud e configure uma chave restrita ao domínio do site em `.env.local`:
 

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://skullservantt.github.io/SaoSalvadorPRJ/sitemap.xml
